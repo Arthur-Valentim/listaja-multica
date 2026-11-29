@@ -50,7 +50,7 @@ O armazenamento é realizado na chave `listaja.tasks`, com os dados mantidos no 
 
 ```text
 listaja-multica/
-├── README
+├── README.md
 └── listaja/
     ├── public/
     ├── src/
@@ -184,9 +184,3 @@ npm run build
 Todas as verificações devem ser concluídas sem erros.
 
 ---
-
-## Integrantes
-
-- Arthur Valentim
-- Caio Chiabai
-- Murilo Dias
